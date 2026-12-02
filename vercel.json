@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/build/(.*)",
-      "destination": "/public/build/$1"
-    },
-    {
       "source": "/(.*)",
       "destination": "/api/index.php"
     }
